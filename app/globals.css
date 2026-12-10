@@ -184,6 +184,104 @@
   --team-ring: rgba(255, 255, 255, 0.3);
 }
 
+/* Winter dressing. On from December 1 through January 3, off January 4, Toronto time. */
+.holiday {
+  --background: #07110e;
+  --foreground: #f6f3ea;
+  --card: #102019;
+  --card-foreground: #f6f3ea;
+  --popover: #13261e;
+  --popover-foreground: #f6f3ea;
+  --primary: #e4c16a;
+  --primary-foreground: #1a1408;
+  --secondary: #163028;
+  --secondary-foreground: #f6f3ea;
+  --muted: #163028;
+  --muted-foreground: #c5d5c8;
+  --accent: #1c382c;
+  --accent-foreground: #f6f3ea;
+  --border: rgba(228, 193, 106, 0.18);
+  --input: rgba(246, 243, 234, 0.16);
+  --ring: #e4c16a;
+  --brand: #e4c16a;
+  --brand-ink: #1a1408;
+  --pos: #b7d7c4;
+  --neg: #f0b4ac;
+  --panel: #102019;
+  --dim: #a8c0b0;
+  --highlight: rgb(228 193 106 / 0.14);
+  --header-bg: #0c241c;
+  --header-fg: #f6f3ea;
+  --header-muted: #c5d5c8;
+  --header-mark: #e4c16a;
+  --header-border: rgba(228, 193, 106, 0.22);
+  --footer-bg: transparent;
+  --footer-fg: #a8c0b0;
+  --tab-bg: #0a1c16;
+  --tab-fg: #a8c0b0;
+  --tab-active: #f6f3ea;
+  --tab-icon: #e4c16a;
+  --chip: #163028;
+  --team-ring: rgba(228, 193, 106, 0.35);
+  --holiday-ribbon: #143528;
+  --holiday-gold: #f0d48a;
+  --holiday-note: #d7e8d6;
+  caret-color: #e4c16a;
+  scrollbar-color: #2e5344 #07110e;
+}
+
+.light.holiday {
+  --background: #f3eee4;
+  --foreground: #143028;
+  --card: #fffdf8;
+  --card-foreground: #143028;
+  --popover: #fffdf8;
+  --popover-foreground: #143028;
+  --primary: #14583a;
+  --primary-foreground: #fffdf8;
+  --secondary: #e5f0e6;
+  --secondary-foreground: #143028;
+  --muted: #fffdf8;
+  --muted-foreground: #3e624f;
+  --accent: #e5f0e6;
+  --accent-foreground: #143028;
+  --border: rgba(20, 48, 40, 0.14);
+  --input: rgba(20, 48, 40, 0.22);
+  --ring: #14583a;
+  --brand: #14583a;
+  --brand-ink: #fffdf8;
+  --pos: #14583a;
+  --neg: #8d342c;
+  --panel: #fffdf8;
+  --dim: #3e624f;
+  --highlight: rgb(20 88 58 / 0.1);
+  --header-bg: #143028;
+  --header-fg: #f6f3ea;
+  --header-muted: #d5e6d4;
+  --header-mark: #e4c16a;
+  --header-border: rgba(228, 193, 106, 0.28);
+  --footer-bg: #143028;
+  --footer-fg: #d5e6d4;
+  --tab-bg: #143028;
+  --tab-fg: #c5d9c8;
+  --tab-active: #ffffff;
+  --tab-icon: #e4c16a;
+  --chip: #fffdf8;
+  --team-ring: rgba(228, 193, 106, 0.45);
+  caret-color: #14583a;
+  scrollbar-color: #8eaa98 #f3eee4;
+}
+
+.holiday ::selection {
+  background: #e4c16a;
+  color: #1a1408;
+}
+
+.light.holiday ::selection {
+  background: #143028;
+  color: #f6f3ea;
+}
+
 @utility eyebrow {
   font-size: 0.75rem;
   font-weight: 600;
@@ -326,5 +424,79 @@
   .proto-rise,
   .proto-pop {
     animation: none;
+  }
+}
+
+.holiday-banner {
+  display: none;
+  background: var(--holiday-ribbon);
+  color: var(--holiday-note);
+  border-bottom: 1px solid rgba(228, 193, 106, 0.28);
+}
+
+html.holiday .holiday-banner {
+  display: block;
+  position: relative;
+  z-index: 1;
+}
+
+.holiday-dialog-wish {
+  display: none;
+}
+
+html.holiday .holiday-dialog-wish {
+  display: block;
+}
+
+.holiday-snow {
+  display: none;
+}
+
+html.holiday .holiday-snow {
+  display: block;
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.holiday-flake {
+  position: absolute;
+  top: 0;
+  color: #f7f4ea;
+  animation-name: holiday-snow;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+html.holiday .holiday-flake[data-gold] {
+  color: #f0d48a;
+}
+
+html.light.holiday .holiday-flake {
+  color: #143028;
+}
+
+html.light.holiday .holiday-flake[data-gold] {
+  color: #8a6420;
+}
+
+.holiday-snow[data-paused] .holiday-flake {
+  animation-play-state: paused;
+}
+
+@keyframes holiday-snow {
+  from {
+    transform: translate3d(0, -12vh, 0) rotate(0deg);
+  }
+  to {
+    transform: translate3d(var(--drift), 112vh, 0) rotate(var(--spin));
+  }
+}
+
+@media (max-width: 767px), (prefers-reduced-motion: reduce) {
+  html.holiday .holiday-snow {
+    display: none;
   }
 }

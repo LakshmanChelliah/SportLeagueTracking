@@ -3,6 +3,7 @@ import { Big_Shoulders, Source_Sans_3 } from "next/font/google"
 import { PwaRegister } from "@/components/pwa-register"
 import { SiteFrame } from "@/components/site-frame"
 import { TeamProvider } from "@/components/team-provider"
+import { holidayBootScript } from "@/lib/holiday"
 import { readTeamCookie } from "@/lib/read-team"
 import "./globals.css"
 
@@ -44,11 +45,11 @@ export const metadata: Metadata = {
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const team = process.env.STATIC_EXPORT === "1" ? null : await readTeamCookie()
   return (
-    <html lang="en" className={`dark ${sourceSans.variable} ${display.variable} h-full overflow-x-hidden antialiased`}>
+    <html lang="en" className={`dark ${sourceSans.variable} ${display.variable} h-full overflow-x-hidden antialiased`} suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var light=document.cookie.split("; ").indexOf("gdra-theme=light")!==-1;if(light)document.documentElement.classList.add("light");var color=light?"#0c3969":"#09090b";var meta=document.querySelector('meta[name="theme-color"]');if(!meta){meta=document.createElement("meta");meta.setAttribute("name","theme-color");document.head.appendChild(meta)}meta.setAttribute("content",color)}catch(e){}})()`,
+            __html: `(function(){try{var light=document.cookie.split("; ").indexOf("gdra-theme=light")!==-1;if(light)document.documentElement.classList.add("light");var color=light?"#0c3969":"#09090b";var meta=document.querySelector('meta[name="theme-color"]');if(!meta){meta=document.createElement("meta");meta.setAttribute("name","theme-color");document.head.appendChild(meta)}meta.setAttribute("content",color)}catch(e){}})();${holidayBootScript()}`,
           }}
         />
       </head>
