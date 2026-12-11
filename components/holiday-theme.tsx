@@ -49,7 +49,7 @@ export function HolidayTheme({ banner = true }: { banner?: boolean }) {
               Happy holidays
             </span>
             <span className="text-[13px] leading-5 text-[var(--holiday-note)]">
-              From the GD RA Volleyball League. See you on the court.
+              From the GD RA Volleyball League. See you on the court next year.
             </span>
           </p>
           <div className="holiday-lights" aria-hidden="true">
