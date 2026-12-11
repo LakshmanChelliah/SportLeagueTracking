@@ -3,15 +3,14 @@
 import { Moon, Sun } from "lucide-react"
 import { useEffect, useState } from "react"
 import { cn } from "cn"
+import { activeThemeColor } from "@/lib/theme-color"
 
 export const THEME_COOKIE = "gdra-theme"
-
-const themeColor = { light: "#0c3969", dark: "#09090b" }
 
 export function applyTheme(theme: "light" | "dark") {
   document.documentElement.classList.toggle("light", theme === "light")
   document.cookie = `${THEME_COOKIE}=${theme}; Path=/; Max-Age=31536000; SameSite=Lax`
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", themeColor[theme])
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", activeThemeColor(theme))
 }
 
 function readTheme(): "light" | "dark" {
@@ -24,7 +23,7 @@ export function ThemeToggle({ tone = "header" }: { tone?: "header" | "surface" }
   useEffect(() => {
     const current = readTheme()
     setTheme(current)
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", themeColor[current])
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", activeThemeColor(current))
   }, [])
 
   const light = theme === "light"
