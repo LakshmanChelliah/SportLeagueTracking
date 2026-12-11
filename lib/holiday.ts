@@ -6,8 +6,8 @@ export const HOLIDAY_OFF = "2027-01-04"
 
 /** Browser chrome color while the holiday theme is on. Matches the dressed header. */
 export const HOLIDAY_THEME_COLOR = {
-  light: "#143028",
-  dark: "#0c241c",
+  light: "#0f6a3a",
+  dark: "#0e5a34",
 } as const
 
 /** Calendar date in America/Toronto as YYYY-MM-DD. December and January are both standard time. */

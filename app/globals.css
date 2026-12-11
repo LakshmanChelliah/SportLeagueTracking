@@ -186,59 +186,61 @@
 
 /* Winter dressing. On from December 1 through January 3, off January 4, Toronto time. */
 .holiday {
-  --background: #07110e;
+  --background: #07140f;
   --foreground: #f6f3ea;
-  --card: #102019;
+  --card: #0e2418;
   --card-foreground: #f6f3ea;
-  --popover: #13261e;
+  --popover: #10281c;
   --popover-foreground: #f6f3ea;
-  --primary: #e4c16a;
-  --primary-foreground: #1a1408;
+  --primary: #ff6b6b;
+  --primary-foreground: #3a1010;
   --secondary: #163028;
   --secondary-foreground: #f6f3ea;
   --muted: #163028;
-  --muted-foreground: #c5d5c8;
+  --muted-foreground: #c5dccb;
   --accent: #1c382c;
   --accent-foreground: #f6f3ea;
-  --border: rgba(228, 193, 106, 0.18);
+  --border: rgba(180, 220, 190, 0.16);
   --input: rgba(246, 243, 234, 0.16);
-  --ring: #e4c16a;
-  --brand: #e4c16a;
-  --brand-ink: #1a1408;
-  --pos: #b7d7c4;
+  --ring: #ff6b6b;
+  --brand: #ff6b6b;
+  --brand-ink: #3a1010;
+  --pos: #8fd4a8;
   --neg: #f0b4ac;
-  --panel: #102019;
-  --dim: #a8c0b0;
-  --highlight: rgb(228 193 106 / 0.14);
-  --header-bg: #0c241c;
-  --header-fg: #f6f3ea;
-  --header-muted: #c5d5c8;
-  --header-mark: #e4c16a;
-  --header-border: rgba(228, 193, 106, 0.22);
+  --panel: #0e2418;
+  --dim: #a8cbb6;
+  --highlight: rgb(255 107 107 / 0.16);
+  --header-bg: #0e5a34;
+  --header-fg: #f4fff6;
+  --header-muted: #c9ead4;
+  --header-mark: #ff9a94;
+  --header-border: rgba(255, 180, 174, 0.28);
   --footer-bg: transparent;
-  --footer-fg: #a8c0b0;
-  --tab-bg: #0a1c16;
-  --tab-fg: #a8c0b0;
-  --tab-active: #f6f3ea;
-  --tab-icon: #e4c16a;
+  --footer-fg: #a8cbb6;
+  --tab-bg: #0c3d24;
+  --tab-fg: #c9ead4;
+  --tab-active: #f4fff6;
+  --tab-icon: #ff6b6b;
   --chip: #163028;
-  --team-ring: rgba(228, 193, 106, 0.35);
-  --holiday-ribbon: #143528;
-  --holiday-gold: #f0d48a;
-  --holiday-note: #d7e8d6;
-  caret-color: #e4c16a;
-  scrollbar-color: #2e5344 #07110e;
+  --team-ring: rgba(255, 107, 107, 0.45);
+  --holiday-ribbon: #9d1c28;
+  --holiday-wish: #fff6f2;
+  --holiday-note: #e7f8ec;
+  --holiday-red: #ff6b6b;
+  --holiday-green: #b6f5c8;
+  caret-color: #ff6b6b;
+  scrollbar-color: #2e5344 #07140f;
 }
 
 .light.holiday {
-  --background: #f3eee4;
+  --background: #f4f7f2;
   --foreground: #143028;
   --card: #fffdf8;
   --card-foreground: #143028;
   --popover: #fffdf8;
   --popover-foreground: #143028;
-  --primary: #14583a;
-  --primary-foreground: #fffdf8;
+  --primary: #c1272d;
+  --primary-foreground: #fff8f6;
   --secondary: #e5f0e6;
   --secondary-foreground: #143028;
   --muted: #fffdf8;
@@ -247,39 +249,40 @@
   --accent-foreground: #143028;
   --border: rgba(20, 48, 40, 0.14);
   --input: rgba(20, 48, 40, 0.22);
-  --ring: #14583a;
-  --brand: #14583a;
-  --brand-ink: #fffdf8;
-  --pos: #14583a;
+  --ring: #c1272d;
+  --brand: #c1272d;
+  --brand-ink: #fff8f6;
+  --pos: #0f6a3a;
   --neg: #8d342c;
   --panel: #fffdf8;
   --dim: #3e624f;
-  --highlight: rgb(20 88 58 / 0.1);
-  --header-bg: #143028;
-  --header-fg: #f6f3ea;
-  --header-muted: #d5e6d4;
-  --header-mark: #e4c16a;
-  --header-border: rgba(228, 193, 106, 0.28);
-  --footer-bg: #143028;
-  --footer-fg: #d5e6d4;
-  --tab-bg: #143028;
-  --tab-fg: #c5d9c8;
+  --highlight: rgb(193 39 45 / 0.1);
+  --header-bg: #0f6a3a;
+  --header-fg: #f4fff6;
+  --header-muted: #d7f0df;
+  --header-mark: #ffc9c4;
+  --header-border: rgba(255, 201, 196, 0.35);
+  --footer-bg: #0f6a3a;
+  --footer-fg: #d7f0df;
+  --tab-bg: #0f6a3a;
+  --tab-fg: #d7f0df;
   --tab-active: #ffffff;
-  --tab-icon: #e4c16a;
+  --tab-icon: #ffc9c4;
   --chip: #fffdf8;
-  --team-ring: rgba(228, 193, 106, 0.45);
-  caret-color: #14583a;
-  scrollbar-color: #8eaa98 #f3eee4;
+  --team-ring: rgba(255, 201, 196, 0.5);
+  --holiday-red: #c1272d;
+  caret-color: #c1272d;
+  scrollbar-color: #8eaa98 #f4f7f2;
 }
 
 .holiday ::selection {
-  background: #e4c16a;
-  color: #1a1408;
+  background: #ff6b6b;
+  color: #3a1010;
 }
 
 .light.holiday ::selection {
-  background: #143028;
-  color: #f6f3ea;
+  background: #c1272d;
+  color: #fff8f6;
 }
 
 @utility eyebrow {
@@ -431,13 +434,18 @@
   display: none;
   background: var(--holiday-ribbon);
   color: var(--holiday-note);
-  border-bottom: 1px solid rgba(228, 193, 106, 0.28);
 }
 
 html.holiday .holiday-banner {
   display: block;
   position: relative;
   z-index: 1;
+}
+
+/* Filled actions use a holly red. Labels stay on the lighter red so they stay readable. */
+html.holiday:not(.light) :is(a, button, span).bg-brand {
+  background-color: #c1272d;
+  color: #fff8f6;
 }
 
 .holiday-dialog-wish {
@@ -470,16 +478,43 @@ html.holiday .holiday-snow {
   animation-iteration-count: infinite;
 }
 
-html.holiday .holiday-flake[data-gold] {
-  color: #f0d48a;
+html.holiday .holiday-flake[data-tone="red"] {
+  color: #ff6b6b;
+}
+
+html.holiday .holiday-flake[data-tone="green"] {
+  color: #5ee08a;
 }
 
 html.light.holiday .holiday-flake {
-  color: #143028;
+  color: #0f6a3a;
 }
 
-html.light.holiday .holiday-flake[data-gold] {
-  color: #8a6420;
+html.light.holiday .holiday-flake[data-tone="red"] {
+  color: #c1272d;
+}
+
+.holiday-lights {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 2px;
+  padding: 7px 0 8px;
+  background: #102018;
+}
+
+.holiday-lights span {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+}
+
+.holiday-lights span[data-bulb="red"] {
+  background: #ff5a5a;
+}
+
+.holiday-lights span[data-bulb="green"] {
+  background: #3dce78;
 }
 
 .holiday-snow[data-paused] .holiday-flake {

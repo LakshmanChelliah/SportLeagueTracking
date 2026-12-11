@@ -36,7 +36,7 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
           <div className="flex items-start justify-between gap-3">
             <DialogHeader>
               <div className="holiday-dialog-wish">
-                <p className="font-display text-[28px] leading-none tracking-wide text-[var(--holiday-gold)] uppercase">Happy holidays</p>
+                <p className="font-display text-[28px] leading-none tracking-wide text-[var(--holiday-red)] uppercase">Happy holidays</p>
                 <p className="mt-1.5 text-[13px] leading-5 text-muted-foreground">From the GD RA Volleyball League. See you on the court.</p>
               </div>
               <DialogTitle className="font-display text-3xl font-bold tracking-wide uppercase">Which team are you on?</DialogTitle>
