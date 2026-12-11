@@ -37,7 +37,7 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
             <DialogHeader>
               <div className="holiday-dialog-wish">
                 <p className="font-display text-[28px] leading-none tracking-wide text-[var(--holiday-red)] uppercase">Happy holidays</p>
-                <p className="mt-1.5 text-[13px] leading-5 text-muted-foreground">From the GD RA Volleyball League. See you on the court.</p>
+                <p className="mt-1.5 text-[13px] leading-5 text-muted-foreground">From the GD RA Volleyball League. See you on the court next year.</p>
               </div>
               <DialogTitle className="font-display text-3xl font-bold tracking-wide uppercase">Which team are you on?</DialogTitle>
               <DialogDescription>Your next match leads the page. The rest of the night and the standings stay with it.</DialogDescription>
